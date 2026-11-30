@@ -49,6 +49,15 @@
         "url": "https://github.com/drophit/skaild.git",
         "ref": "vfable-5.1"
       }
+    },
+    {
+      "name": "skaild-fable-5.2",
+      "description": "skAIld — the disciplined plan → build → ship loop for Claude Code. Slash commands you invoke, or Claude reaches for automatically. Tuned for Fable 5.2.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/drophit/skaild.git",
+        "ref": "vfable-5.2"
+      }
     }
   ]
 }
